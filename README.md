@@ -1,17 +1,21 @@
-ExpNo:10 Implementation of Classical Planning Algorithm
+# ExpNo:10 Implementation of Classical Planning Algorithm
+
 Name: MANIKANDAN M
 
 Reg no: 212224040183
 
 DATE:03:12:2026
+# Algorithm or Steps Involved:
+<ol>
+  <li>Define the initial state</li>
+  <li>Define the goal state</li>
+  <li>Define the actions</li>
+  <li>Find a <b>plan</b> to reach the goal state</li>
+  <li>Print the plan</li>
+</ol>
 
-Algorithm or Steps Involved:
-Define the initial state
-Define the goal state
-Define the actions
-Find a plan to reach the goal state
-Print the plan
-Example - 1
+# Example - 1
+```
 initial_state = {'A': 'Table', 'B': 'Table'}
 goal_state = {'A': 'B', 'B': 'Table'}
 
@@ -22,9 +26,13 @@ actions = {
 
 plan = find_plan(initial_state, goal_state, actions)
 print(plan)
-Output:
+```
+# Output:
+```
 ['move_A_to_B']
-Example - 2
+```
+# Example - 2
+```
 initial_state = {'A': 'Table', 'B': 'Table', 'C': 'Table'}
 goal_state = {'A': 'B', 'B': 'C', 'C': 'Table'}
 
@@ -36,12 +44,19 @@ actions = {
 
 plan = find_plan(initial_state, goal_state, actions)
 print(plan)
-Output:
+```
+# Output:
+```
 ['move_A_to_B', 'move_B_to_C']
-Please Prepare Solution or Definition For the method find_plan(initial_state, goal_state, actions)
-You Can use any of the searching Strategies for planning and executing a sequence of actions.
-You can also look in to the Code given in the Repository.
-Program :
+```
+
+# Please Prepare Solution or Definition For the method find_plan(initial_state, goal_state, actions)
+<h3>You Can use any of the searching Strategies for planning and executing a sequence of actions.<br> You can also look in to the Code given in the Repository.</h3>
+
+
+# Program :
+
+```
 
 from collections import deque
 
@@ -204,7 +219,10 @@ plan = find_plan(initial_state, goal_state, actions)
 
 print("\nExample 2:")
 print("Plan:", plan)
-Output :
-image
-Result :
+```
+
+# Output :
+<img width="1275" height="143" alt="image" src="https://github.com/user-attachments/assets/e71df71d-5726-4448-84fd-bfd4d6ac92b2" />
+
+# Result :
 Thus the program has bee executed successfully.
